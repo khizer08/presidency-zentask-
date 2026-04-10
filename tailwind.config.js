@@ -1,0 +1,73 @@
+export default {
+  darkMode: 'class',
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  theme: {
+    extend: {
+      colors: {
+        'on-secondary-fixed': '#00483d',
+        'on-primary': '#fbf8ff',
+        'inverse-on-surface': '#9c9da0',
+        'surface-variant': '#dfe3e9',
+        'on-surface-variant': '#5b5f65',
+        'inverse-primary': '#8c95fb',
+        'on-secondary-fixed-variant': '#256659',
+        'primary-container': '#8c95fb',
+        'on-tertiary-fixed-variant': '#6f4d37',
+        'surface-dim': '#d6dae0',
+        'outline-variant': '#aeb2b8',
+        'error': '#a8364b',
+        'on-primary-fixed-variant': '#0f187f',
+        'primary-fixed': '#8c95fb',
+        'surface-container': '#eceef3',
+        'background': '#f9f9fc',
+        'tertiary-container': '#fdcdb1',
+        'primary': '#4c55b6',
+        'tertiary-dim': '#6d4b36',
+        'surface-container-high': '#e6e8ed',
+        'on-primary-container': '#000577',
+        'on-error': '#fff7f7',
+        'inverse-surface': '#0c0e11',
+        'secondary-dim': '#1a5d51',
+        'on-tertiary-fixed': '#4f311e',
+        'secondary': '#29695d',
+        'surface-container-low': '#f2f3f7',
+        'primary-fixed-dim': '#7f88ec',
+        'tertiary-fixed-dim': '#eec0a4',
+        'surface-bright': '#f9f9fc',
+        'outline': '#777b80',
+        'on-tertiary-container': '#64432f',
+        'surface': '#f9f9fc',
+        'secondary-fixed-dim': '#a1e1d1',
+        'tertiary-fixed': '#fdcdb1',
+        'tertiary': '#7b5741',
+        'on-primary-fixed': '#000000',
+        'error-dim': '#6b0221',
+        'surface-tint': '#4c55b6',
+        'on-surface': '#2e3338',
+        'secondary-fixed': '#afefdf',
+        'on-tertiary': '#fff7f5',
+        'error-container': '#f97386',
+        'on-background': '#2e3338',
+        'primary-dim': '#4048a9',
+        'on-secondary': '#e3fff6',
+        'on-secondary-container': '#185c4f',
+        'on-error-container': '#6e0523',
+        'surface-container-lowest': '#ffffff',
+        'surface-container-highest': '#dfe3e9',
+        'secondary-container': '#afefdf'
+      },
+      borderRadius: {
+        DEFAULT: '1rem',
+        lg: '2rem',
+        xl: '3rem',
+        full: '9999px'
+      },
+      fontFamily: {
+        headline: ['Manrope'],
+        body: ['Manrope'],
+        label: ['Plus Jakarta Sans']
+      }
+    }
+  },
+  plugins: []
+}

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Methodology | ZenTask - How It Works</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;500;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "tertiary": "#7b5741",
+                      "primary": "#4c55b6",
+                      "surface-container-highest": "#dfe3e9",
+                      "on-primary-container": "#000577",
+                      "secondary-fixed": "#afefdf",
+                      "secondary-container": "#afefdf",
+                      "on-secondary": "#e3fff6",
+                      "tertiary-container": "#fdcdb1",
+                      "surface": "#f9f9fc",
+                      "background": "#f9f9fc",
+                      "error-dim": "#6b0221",
+                      "on-error-container": "#6e0523",
+                      "surface-container-lowest": "#ffffff",
+                      "on-tertiary-fixed": "#4f311e",
+                      "on-primary-fixed": "#000000",
+                      "surface-container": "#eceef3",
+                      "surface-bright": "#f9f9fc",
+                      "on-primary-fixed-variant": "#0f187f",
+                      "outline-variant": "#aeb2b8",
+                      "primary-fixed": "#8c95fb",
+                      "surface-dim": "#d6dae0",
+                      "on-tertiary-container": "#64432f",
+                      "on-surface": "#2e3338",
+                      "on-surface-variant": "#5b5f65",
+                      "on-tertiary": "#fff7f5",
+                      "on-tertiary-fixed-variant": "#6f4d37",
+                      "tertiary-fixed": "#fdcdb1",
+                      "surface-variant": "#dfe3e9",
+                      "surface-container-high": "#e6e8ed",
+                      "on-primary": "#fbf8ff",
+                      "secondary-dim": "#1a5d51",
+                      "on-secondary-container": "#185c4f",
+                      "on-secondary-fixed-variant": "#256659",
+                      "inverse-on-surface": "#9c9da0",
+                      "surface-container-low": "#f2f3f7",
+                      "inverse-primary": "#8c95fb",
+                      "inverse-surface": "#0c0e11",
+                      "tertiary-fixed-dim": "#eec0a4",
+                      "secondary": "#29695d",
+                      "outline": "#777b80",
+                      "on-error": "#fff7f7",
+                      "error-container": "#f97386",
+                      "on-secondary-fixed": "#00483d",
+                      "tertiary-dim": "#6d4b36",
+                      "primary-dim": "#4048a9",
+                      "error": "#a8364b",
+                      "secondary-fixed-dim": "#a1e1d1",
+                      "on-background": "#2e3338",
+                      "surface-tint": "#4c55b6",
+                      "primary-fixed-dim": "#7f88ec",
+                      "primary-container": "#8c95fb"
+              },
+              "borderRadius": {
+                      "DEFAULT": "1rem",
+                      "lg": "2rem",
+                      "xl": "3rem",
+                      "full": "9999px"
+              },
+              "fontFamily": {
+                      "headline": ["Manrope"],
+                      "body": ["Manrope"],
+                      "label": ["Plus Jakarta Sans"]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .aurora-blur {
+            filter: blur(80px);
+            opacity: 0.15;
+            background: linear-gradient(135deg, #4c55b6, #29695d, #fdcdb1);
+        }
+        .glass-card {
+            background: rgba(249, 249, 252, 0.7);
+            backdrop-filter: blur(32px);
+        }
+        .step-line {
+            background: linear-gradient(to bottom, #4c55b6 0%, #29695d 50%, #fdcdb1 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/20">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-slate-900/80 backdrop-blur-3xl shadow-xl shadow-indigo-500/5">
+<nav class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="text-2xl font-bold tracking-tighter text-indigo-600 dark:text-indigo-400 font-manrope">ZenTask</div>
+<div class="hidden md:flex items-center gap-10 font-manrope text-sm font-medium tracking-tight">
+<a class="text-slate-500 dark:text-slate-400 pb-1 hover:text-indigo-500 transition-colors duration-300" href="#">Features</a>
+<a class="text-indigo-600 dark:text-indigo-400 border-b-2 border-indigo-500 pb-1 hover:text-indigo-500 transition-colors duration-300" href="#">Methodology</a>
+<a class="text-slate-500 dark:text-slate-400 pb-1 hover:text-indigo-500 transition-colors duration-300" href="#">Pricing</a>
+<a class="text-slate-500 dark:text-slate-400 pb-1 hover:text-indigo-500 transition-colors duration-300" href="#">Support</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary hover:primary-dim text-on-primary px-6 py-2.5 rounded-full font-label font-semibold text-sm scale-95 active:opacity-80 transition-all shadow-lg shadow-primary/20">
+                    Get Started
+                </button>
+</div>
+</nav>
+</header>
+<main class="relative pt-32 pb-24 overflow-hidden">
+<!-- Aurora Background Elements -->
+<div class="absolute top-0 -left-1/4 w-[600px] h-[600px] aurora-blur rounded-full"></div>
+<div class="absolute bottom-0 -right-1/4 w-[600px] h-[600px] aurora-blur rounded-full"></div>
+<!-- Hero Section -->
+<section class="max-w-4xl mx-auto px-8 text-center mb-32">
+<span class="inline-block px-4 py-1.5 mb-6 rounded-full bg-secondary-container text-on-secondary-container font-label text-xs font-bold uppercase tracking-widest">The Methodology</span>
+<h1 class="text-5xl md:text-7xl font-extrabold font-headline tracking-tighter mb-8 leading-[1.1] text-on-surface">
+                From Chaos to <span class="bg-clip-text text-transparent bg-gradient-to-br from-primary to-secondary">Quiet Clarity.</span>
+</h1>
+<p class="text-xl text-on-surface-variant font-light max-w-2xl mx-auto leading-relaxed">
+                We’ve deconstructed the art of productivity into a serene, architectural journey. Follow the horizon as we build your mental sanctuary.
+            </p>
+</section>
+<!-- Methodology Flow Chart -->
+<section class="max-w-6xl mx-auto px-8 relative">
+<!-- Connecting Line -->
+<div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-1 -translate-x-1/2 step-line opacity-20 rounded-full"></div>
+<div class="space-y-24 relative">
+<!-- Step 1: Project Initiation -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-12 group">
+<div class="w-full md:w-[45%] text-right order-2 md:order-1">
+<h3 class="text-2xl font-bold font-headline mb-4">1. Project Initiation</h3>
+<p class="text-on-surface-variant leading-relaxed">Capturing the initial chaos of scattered thoughts, emails, and to-dos before they overwhelm your focus.</p>
+</div>
+<div class="relative z-10 w-16 h-16 flex items-center justify-center rounded-full bg-surface-container-lowest shadow-xl ring-4 ring-surface order-1 md:order-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="temp_preferences_custom">temp_preferences_custom</span>
+</div>
+<div class="w-full md:w-[45%] order-3">
+<div class="glass-card p-6 rounded-xl border border-outline-variant/10 shadow-xl group-hover:scale-[1.02] transition-transform">
+<img class="w-full h-48 object-cover rounded-lg mb-4" data-alt="abstract artistic visualization of scattered geometric shapes representing mental chaos in soft blue and violet tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBph7WikSn7Be2KQIDJtuU6RTBZuJF4cZdQ4xh0NXy6kCquUg1NEgg0SiC_yEQx1g7fcHgj-3_je3yCnZGpAzWGyslZs456kdbBlq5XmhGxJE80NuKoFOo1qiRVlEvoR-gM90B83jXWlJLDNwT2wZ95HTpq_-mhev5tYe8aGo0p25Kms6EjHGru_voPyj4_zX4hJ5wYlrohgNHav7X09pDfsIINRcBNqsxfnbeTZSCRR8QGnaSqCO4SDt358UTCzftFGBKbSGKZeH9s"/>
+</div>
+</div>
+</div>
+<!-- Step 2: Site Excavation -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-12 group">
+<div class="w-full md:w-[45%] order-3 md:order-1">
+<div class="glass-card p-6 rounded-xl border border-outline-variant/10 shadow-xl group-hover:scale-[1.02] transition-transform">
+<img class="w-full h-48 object-cover rounded-lg mb-4" data-alt="minimalist overhead shot of a clean workspace with one single notebook and a pen on a light wood surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtLQGL0cXMznLbjFJ94SAfXpKzEPgZa98gVQOEOhiGa3Pq7qQZc_tZ_qO5-AC1S4ycZjdXq_O_mpGRQ0wGdXKUQTZQkl0DTYZnkzJQ55wvQcUANLcAYbGyeq77ENRRvT25sA-pqF5SesPKrQLhp82N5m7f1dcTjP_WbcAJoNoqnrnXnziZrc49Ab6vz8Sbg4tfDNwVn2tzK8QW5nV8nsXo0XAI4PJ9vtrP4nfn_1lHK1SlcJA5msyEbHyeaVQS2YrSPEgALpgFBz1k"/>
+</div>
+</div>
+<div class="relative z-10 w-16 h-16 flex items-center justify-center rounded-full bg-surface-container-lowest shadow-xl ring-4 ring-surface order-1 md:order-2">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="cleaning_services">cleaning_services</span>
+</div>
+<div class="w-full md:w-[45%] text-left order-2">
+<h3 class="text-2xl font-bold font-headline mb-4">2. Site Excavation (Brain Dump)</h3>
+<p class="text-on-surface-variant leading-relaxed">Clearing the mental clutter. We dig deep to unearth every hidden task, leaving the site clean for new construction.</p>
+</div>
+</div>
+<!-- Step 3: Foundation -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-12 group">
+<div class="w-full md:w-[45%] text-right order-2 md:order-1">
+<h3 class="text-2xl font-bold font-headline mb-4">3. Foundation (Smart Extraction)</h3>
+<p class="text-on-surface-variant leading-relaxed">AI-driven identification of core pillars. We separate the noise from the signal to identify what truly moves the needle.</p>
+</div>
+<div class="relative z-10 w-16 h-16 flex items-center justify-center rounded-full bg-surface-container-lowest shadow-xl ring-4 ring-surface order-1 md:order-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="grid_view" data-weight="fill" style="font-variation-settings: 'FILL' 1;">grid_view</span>
+</div>
+<div class="w-full md:w-[45%] order-3">
+<div class="glass-card p-6 rounded-xl border border-outline-variant/10 shadow-xl group-hover:scale-[1.02] transition-transform">
+<img class="w-full h-48 object-cover rounded-lg mb-4" data-alt="close-up of architectural model foundation with precise lines and soft ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcmEMX1x-t6djry0jUzSIYpLSHV4IWXDGBmr_wtEKLQNKoIVkiP8NzNMOONJHeJogcdYVLtiTngju0o5PCJqxe3BCp8uY7vxqFNz92uAv7bqwTJmySygiGAi_Ynf4g2D9Xco3kBUdD5I3mNW2zPwDNASTH1QKcdJRuhcC0jwfMb-VhSB5ocuT_HnZpwbs4Ml6mlYpwo-XRsOsQHUf9U_qIXTqkkGs3nPpwcPr8hGYU6CTHq58EqdUileAO-zQpS_BL3SOFyvE6ty09"/>
+</div>
+</div>
+</div>
+<!-- Step 4: Concrete Mixing -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-12 group">
+<div class="w-full md:w-[45%] order-3 md:order-1">
+<div class="glass-card p-6 rounded-xl border border-outline-variant/10 shadow-xl group-hover:scale-[1.02] transition-transform">
+<img class="w-full h-48 object-cover rounded-lg mb-4" data-alt="swirling colors of sea foam and sand blending together in a calm organic pattern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbuQX3u-zy-ENqWdcc5dh2gJq66ZkH44RTJ6LPaNPoaXY-f4eMxLLsps5YeVKnJM6cea6_r2BCEoiDQ1MA_SB-5Fd7sL1t_dCIWma-TBQKdPeg-2fbqkLxSsQDnDA-HenQFq5_N09XwMnD8X4nSQ0WVBFEZgtFqisxIS7g53T0F0cTLVPK5lrl_MDhIvclcoDKN8ZVIjAh8TRxHXkWsBzJh8YlIbYu-Uwb7CaI_ffBKoemklhhhCgJy4S4L21lYu9Bp9b7aIIK3p1t"/>
+</div>
+</div>
+<div class="relative z-10 w-16 h-16 flex items-center justify-center rounded-full bg-surface-container-lowest shadow-xl ring-4 ring-surface order-1 md:order-2">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="blender">blender</span>
+</div>
+<div class="w-full md:w-[45%] text-left order-2">
+<h3 class="text-2xl font-bold font-headline mb-4">4. Concrete Mixing (Context Blending)</h3>
+<p class="text-on-surface-variant leading-relaxed">Balancing your available energy with task urgency. We pour context into your schedule to ensure a solid structure.</p>
+</div>
+</div>
+<!-- Step 5: Structural Framing -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-12 group">
+<div class="w-full md:w-[45%] text-right order-2 md:order-1">
+<h3 class="text-2xl font-bold font-headline mb-4">5. Structural Framing (Adaptive UI)</h3>
+<p class="text-on-surface-variant leading-relaxed">Building your focus environment. The interface shifts dynamically to show only what you need to see right now.</p>
+</div>
+<div class="relative z-10 w-16 h-16 flex items-center justify-center rounded-full bg-surface-container-lowest shadow-xl ring-4 ring-surface order-1 md:order-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="aspect_ratio">aspect_ratio</span>
+</div>
+<div class="w-full md:w-[45%] order-3">
+<div class="glass-card p-6 rounded-xl border border-outline-variant/10 shadow-xl group-hover:scale-[1.02] transition-transform">
+<img class="w-full h-48 object-cover rounded-lg mb-4" data-alt="futuristic building frame reflecting a clear blue sky with modern glass elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVjqo4bhcEPGfrYMwk3ee3f4iSjILclv9AGH1HIAaxNF-wh7l_xE27S4uXC6PuO1RCKDSvndSCFrf0nzpedDfDP4lrOVyTcEl9xUq4pvzHtfidAf-WikUbAJaOFOeCXolNtdI-qOK3Omqngi1TwrMG6yQmtmNUgjWjbgT33cQm040RLlz3rGXICZx5ZcrUIgnNz5BTWy4MarXKsqoE5G-xI53iqxJ0fDr6-M25kXZcchulwSIPmyN8FcMDmlIxKxZdnFPkBBBMjNPX"/>
+</div>
+</div>
+</div>
+<!-- Step 6: Roofing -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-12 group">
+<div class="w-full md:w-[45%] order-3 md:order-1">
+<div class="glass-card p-6 rounded-xl border border-outline-variant/10 shadow-xl group-hover:scale-[1.02] transition-transform">
+<img class="w-full h-48 object-cover rounded-lg mb-4" data-alt="safe interior view looking out through a large window at a peaceful rainy garden" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6PRvwf6x8wJTTLW_DNsONFUAZOwzldrYKqKBde3U8h1LwmBD6oxUg358ir8IEFP8318j8PkJiOQ_1ptvsAV7PuOOkAkL1c4eP-_ZPEzKewhMFHGyLLL7TqYc-zMt87Rlgwrgg6_tcpxQDC8rB6V-egyJK4W30E4PgA1OwtYnDzpRHVFXsTNYb79vxaFHiOsS8FDsCoJhfGTXqQNkJ3MlfDMgdwPSf54brgSY2l6i1o4kn5aKUkQXQE_Vm2kkPI49D-wODfA_awaUh"/>
+</div>
+</div>
+<div class="relative z-10 w-16 h-16 flex items-center justify-center rounded-full bg-surface-container-lowest shadow-xl ring-4 ring-surface order-1 md:order-2">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="shield" data-weight="fill" style="font-variation-settings: 'FILL' 1;">shield</span>
+</div>
+<div class="w-full md:w-[45%] text-left order-2">
+<h3 class="text-2xl font-bold font-headline mb-4">6. Roofing (Protective Focus)</h3>
+<p class="text-on-surface-variant leading-relaxed">Shielding from distractions. We put a lid on notifications and outside noise so you can dwell in deep work.</p>
+</div>
+</div>
+<!-- Step 7: Wall Assembly -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-12 group">
+<div class="w-full md:w-[45%] text-right order-2 md:order-1">
+<h3 class="text-2xl font-bold font-headline mb-4">7. Wall Assembly (Micro-Step Deconstruction)</h3>
+<p class="text-on-surface-variant leading-relaxed">Breaking down large, scary tasks into manageable micro-steps. Each brick is easy to place.</p>
+</div>
+<div class="relative z-10 w-16 h-16 flex items-center justify-center rounded-full bg-surface-container-lowest shadow-xl ring-4 ring-surface order-1 md:order-2">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="view_kanban">view_kanban</span>
+</div>
+<div class="w-full md:w-[45%] order-3">
+<div class="glass-card p-6 rounded-xl border border-outline-variant/10 shadow-xl group-hover:scale-[1.02] transition-transform">
+<img class="w-full h-48 object-cover rounded-lg mb-4" data-alt="meticulous stack of smooth stones balanced perfectly in a zen garden setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDG6oNXu0SPi4e9ECDgPE2Ve_hmEulTQFHLdz7HUOfrCxT9F5l-0QxTTEdUL9q1OsG0sl1dVfMbAHE1y6Df1AI-_HUjbCd8zq1gZYZM6gZ9y_HurSAAqajF1DTAp4P77OQ9N3hk3Ox6KFW8iX3uqTAwOokNAT-fGeNwpNd9miKVxmOoPimKBGzhfRY0PYRiqBwSPvyIt7v6gTUag3Sjrunz7ABTX6-fQR1PXzopoDVcZe-T_UXzDdVOeMKpk_4-Pb7XJ7KnX4MKcaVt"/>
+</div>
+</div>
+</div>
+<!-- Step 8: Exterior Finishes -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-12 group">
+<div class="w-full md:w-[45%] order-3 md:order-1">
+<div class="glass-card p-6 rounded-xl border border-outline-variant/10 shadow-xl group-hover:scale-[1.02] transition-transform">
+<img class="w-full h-48 object-cover rounded-lg mb-4" data-alt="top view of an open journal with a checklist marked with gentle strokes on a textured white desk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALr5on-DTBm6Cu1bpxVH3Du8m5NVMz-R9FPNqmGQHN0oTvuuWKmb-_p8wZXnZYoTKXjjnFtmKtdaRjrtoUTWqzKM7ZuC24ak0AKde1ELB2HIOb4lwPAzrDedjTnBkM00LcHCQwlFeA3rMqLp6SVOYH7oH_3hvMC6FVn1gq8vVnnTJ85CitJpA_UcPQWzeuIEaz19prSSiG8VTqN6Yw9gYLkoaa36yPpKn45E3vU-MIvAtrxepOWa1SP-d7TlGEbxm0v_nKGGq7-xdO"/>
+</div>
+</div>
+<div class="relative z-10 w-16 h-16 flex items-center justify-center rounded-full bg-surface-container-lowest shadow-xl ring-4 ring-surface order-1 md:order-2">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div class="w-full md:w-[45%] text-left order-2">
+<h3 class="text-2xl font-bold font-headline mb-4">8. Exterior Finishes (Calm Review)</h3>
+<p class="text-on-surface-variant leading-relaxed">Reflecting on your achievements. We wrap up the day with a summary that celebrates your flow and progress.</p>
+</div>
+</div>
+<!-- Step 9: House Sale -->
+<div class="flex flex-col md:flex-row items-center justify-between gap-12 group">
+<div class="w-full md:w-[45%] text-right order-2 md:order-1">
+<h3 class="text-2xl font-bold font-headline mb-4">9. House Sale (Mental Clarity)</h3>
+<p class="text-on-surface-variant leading-relaxed">The final state of peace. You’ve built something meaningful. Close the door, walk away, and enjoy true rest.</p>
+</div>
+<div class="relative z-10 w-24 h-24 flex items-center justify-center rounded-full bg-gradient-to-br from-primary to-secondary shadow-2xl ring-8 ring-surface-container-lowest order-1 md:order-2">
+<span class="material-symbols-outlined text-white text-4xl" data-icon="bedtime" data-weight="fill" style="font-variation-settings: 'FILL' 1;">bedtime</span>
+</div>
+<div class="w-full md:w-[45%] order-3">
+<div class="glass-card p-6 rounded-xl border border-outline-variant/10 shadow-xl group-hover:scale-[1.05] transition-transform">
+<img class="w-full h-48 object-cover rounded-lg mb-4" data-alt="tranquil landscape of a calm lake at dawn with mist rising over the water and a distant mountain silhouette" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtxozc4oxHR7RbqTXbzlX2AL6wctllD0eMeEf7L2Bij7ZTIdVETwDKTDebL9lApnbPKsYbukA87g3YYryJ846ApXl9mmUJ3DKjV9f6E3S1kH5PLx46m4FuRLsXZZ3znUOI6MJ3xTj5oILEmLuX4fAdffnPh9njP5e-weFTLW6UAtpQDscLKQEsl-tdnX2HXldhr6ouBnvbHtcxKuB0bnUZvlGqmyge8aQzJahzzguwP6dxmuiAOE4b6abLD5NSAvjUJNkSHOXbA62W"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="mt-48 max-w-4xl mx-auto px-8">
+<div class="glass-card p-12 md:p-20 rounded-xl text-center relative overflow-hidden shadow-2xl border border-white/20">
+<div class="absolute inset-0 aurora-blur -z-10 opacity-30"></div>
+<h2 class="text-4xl md:text-5xl font-extrabold font-headline mb-8 tracking-tight">Ready to Start Your Journey?</h2>
+<p class="text-lg text-on-surface-variant mb-12 max-w-xl mx-auto">Build your mental sanctuary today. ZenTask is the intentional tool for the modern mind.</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary text-white px-10 py-4 rounded-full font-label font-bold text-lg shadow-xl shadow-primary/30 hover:primary-dim transition-all active:scale-95">
+                        Build My ZenTask
+                    </button>
+<button class="bg-surface-container-highest text-on-surface px-10 py-4 rounded-full font-label font-bold text-lg hover:bg-surface-dim transition-all active:scale-95">
+                        Watch the Demo
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-slate-200/50 dark:border-slate-800/50 bg-slate-50 dark:bg-slate-950">
+<div class="max-w-7xl mx-auto py-12 px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="font-manrope font-bold text-slate-900 dark:text-slate-100">ZenTask</div>
+<div class="flex flex-wrap justify-center gap-8 font-plus-jakarta text-xs font-normal text-slate-500 dark:text-slate-400">
+<a class="text-slate-500 hover:text-indigo-500 hover:underline transition-all" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-indigo-500 hover:underline transition-all" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:text-indigo-500 hover:underline transition-all" href="#">Status</a>
+<a class="text-slate-500 hover:text-indigo-500 hover:underline transition-all" href="#">Twitter</a>
+<a class="text-slate-500 hover:text-indigo-500 hover:underline transition-all" href="#">LinkedIn</a>
+</div>
+<div class="font-plus-jakarta text-xs font-normal text-slate-500 dark:text-slate-400">
+                © 2024 ZenTask. Cultivating focus through intentional design.
+            </div>
+</div>
+</footer>
+</body></html>
